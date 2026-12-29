@@ -1,9 +1,9 @@
 # atma-ziya
 
 [![CI](https://github.com/ceminson/atma-ziya/actions/workflows/ci.yml/badge.svg)](https://github.com/ceminson/atma-ziya/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](pyproject.toml)
-[![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20(stdlib)-11151C.svg)](atma_ziya/auditor.py)
+[![License: MIT](https://img.shields.io/badge/License-MIT-B0180E.svg)](LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-211B16.svg)](pyproject.toml)
+[![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20(stdlib)-54473D.svg)](atma_ziya/auditor.py)
 
 > *Named after Ziya — Turkish cinema's legendary tall-tale teller who swore he hunted lions with a pocketknife. The Turkish equivalent of **"Source: Trust me bro."***
 
@@ -12,7 +12,11 @@
 [Turkce README](README.md)
 
 <p align="center">
-  <img src="assets/demo-terminal.svg" alt="atma-ziya offline citation, fake-DOI and AI-slop audit demo" width="880" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/demo-terminal-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/demo-terminal.svg" />
+    <img src="assets/demo-terminal.svg" alt="atma-ziya offline citation, fake-DOI and AI-slop audit demo" width="880" />
+  </picture>
 </p>
 
 ## Quick Start
