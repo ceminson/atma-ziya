@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atma-ziya"
+version = "0.1.0"
+description = "Atma Ziyaaa! Zero-dependency offline citation, fake-DOI, future-year & AI-slop auditor + YOKTez/DergiPark/TUIK/PubMed MCP kit for Google Antigravity and Claude Code."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+keywords = ["academic", "thesis", "citation", "doi", "hallucination", "yoktez", "dergipark", "tuik", "apa", "claude-code", "antigravity", "turkey"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+]
+
+[project.scripts]
+atma-ziya = "atma_ziya.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["atma_ziya*"]

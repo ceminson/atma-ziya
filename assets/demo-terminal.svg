@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="472" viewBox="0 0 880 472" role="img" aria-label="atma-ziya offline citation, fake-DOI and AI-slop audit demo">
+  <defs>
+    <linearGradient id="tbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#11151C"/>
+      <stop offset="100%" stop-color="#0B0E14"/>
+    </linearGradient>
+    <clipPath id="twin">
+      <rect x="8" y="8" width="864" height="456" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+  <rect x="8" y="8" width="864" height="456" rx="14" ry="14" fill="url(#tbg)" stroke="#242C3A" stroke-width="1.5"/>
+  <g clip-path="url(#twin)">
+    <rect x="8" y="8" width="864" height="40" fill="#161B24"/>
+    <line x1="8" y1="48" x2="872" y2="48" stroke="#242C3A" stroke-width="1"/>
+    <circle cx="32" cy="28" r="6" fill="#E05D5D"/>
+    <circle cx="52" cy="28" r="6" fill="#E5B567"/>
+    <circle cx="72" cy="28" r="6" fill="#5CB874"/>
+    <text x="440" y="32" text-anchor="middle" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">atma-ziya — "Atma Ziyaaa!" Offline Atif, DOI &amp; AI-Slop Denetcisi</text>
+
+    <text x="32" y="80" fill="#7EE787" font-family="ui-monospace, Menlo, monospace" font-size="14" font-weight="700">$</text>
+    <text x="48" y="80" fill="#E6EDF3" font-family="ui-monospace, Menlo, monospace" font-size="14">python3 install.py audit tez_taslagi.md</text>
+    <text x="32" y="102" fill="#8B949E" font-family="ui-monospace, Menlo, monospace" font-size="12">YOKTez · DergiPark · TUIK · PubMed/OpenAlex · Zero-Dependency Python 3.9+</text>
+
+    <rect x="32" y="120" width="128" height="24" rx="5" fill="#3B1519" stroke="#F85149" stroke-width="1"/>
+    <text x="96" y="136" text-anchor="middle" fill="#FF7B72" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">HATA · ATIF</text>
+    <text x="174" y="136" fill="#E6EDF3" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="600">Metinde var, Kaynakca'da YOK: Kaya, 2023</text>
+    <text x="174" y="155" fill="#8B949E" font-family="ui-monospace, Menlo, monospace" font-size="12">Parantez + anlatim (Yilmaz 2024) capraz kontrolu hayalet atfi yakaladi</text>
+
+    <rect x="32" y="172" width="128" height="24" rx="5" fill="#3B1519" stroke="#F85149" stroke-width="1"/>
+    <text x="96" y="188" text-anchor="middle" fill="#FF7B72" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">HATA · YIL</text>
+    <text x="174" y="188" fill="#E6EDF3" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="600">Gelecekten uydurma yayin yili: Ziya, 2099</text>
+    <text x="174" y="207" fill="#8B949E" font-family="ui-monospace, Menlo, monospace" font-size="12">Henuz yayinlanmamis tarihli LLM halusinasyonu reddedildi</text>
+
+    <rect x="32" y="224" width="128" height="24" rx="5" fill="#3B1519" stroke="#F85149" stroke-width="1"/>
+    <text x="96" y="240" text-anchor="middle" fill="#FF7B72" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">HATA · DOI</text>
+    <text x="174" y="240" fill="#E6EDF3" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="600">Supheli DOI: 10.xxxx/fake-doi · Satir 5: [kaynak eklenecek]</text>
+    <text x="174" y="259" fill="#8B949E" font-family="ui-monospace, Menlo, monospace" font-size="12">Sahte DOI sablonu ve tamamlanmamis yer tutucular tespit edildi</text>
+
+    <rect x="32" y="276" width="128" height="24" rx="5" fill="#3B2B12" stroke="#D29922" stroke-width="1"/>
+    <text x="96" y="292" text-anchor="middle" fill="#E3B341" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">UYARI · AI</text>
+    <text x="174" y="292" fill="#E6EDF3" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="600">Satir 3 &amp; 7: AI-slop ("gunumuzun hizla degisen...", "sadece X degil...")</text>
+    <text x="174" y="311" fill="#8B949E" font-family="ui-monospace, Menlo, monospace" font-size="12">Kaynakca'da unutulmus eser: Arslan, 2021 · Alintilara dokunulmaz</text>
+
+    <line x1="32" y1="336" x2="848" y2="336" stroke="#242C3A" stroke-width="1"/>
+    <rect x="32" y="352" width="128" height="26" rx="5" fill="#491319" stroke="#F85149" stroke-width="1.2"/>
+    <text x="96" y="369" text-anchor="middle" fill="#FF7B72" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="800">ATMA ZIYAAA!</text>
+    <text x="174" y="369" fill="#FF7B72" font-family="ui-monospace, Menlo, monospace" font-size="13.5" font-weight="700">KARAR: 10 bulgu yakalandi (cikis kodu: 1)</text>
+
+    <rect x="32" y="394" width="128" height="24" rx="5" fill="#122B1E" stroke="#3FB950" stroke-width="1"/>
+    <text x="96" y="410" text-anchor="middle" fill="#7EE787" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">MCP KURULUM</text>
+    <text x="174" y="410" fill="#79C0FF" font-family="ui-monospace, Menlo, monospace" font-size="13" font-weight="600">python3 install.py install --pip-kur</text>
+    <text x="174" y="432" fill="#7EE787" font-family="ui-monospace, Menlo, monospace" font-size="12">Antigravity + Claude Code -> yoktez, dergipark, tuik, paper-search, consensus, exa</text>
+  </g>
+</svg>
